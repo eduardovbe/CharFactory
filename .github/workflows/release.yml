@@ -42,7 +42,7 @@ jobs:
       - name: Tar (Linux)
         if: matrix.target == 'linux'
         run: tar -czf "Char-Factory-${{ github.ref_name }}-linux.tar.gz" -C dist "Char Factory"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.target }}
           path: Char-Factory-*
